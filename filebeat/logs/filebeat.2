@@ -1,0 +1,43 @@
+2026-02-11T12:10:34.647+0530	INFO	instance/beat.go:686	Home path: [C:\Users\sambh\OneDrive\Desktop\elk-siem\filebeat] Config path: [C:\Users\sambh\OneDrive\Desktop\elk-siem\filebeat] Data path: [C:\Users\sambh\OneDrive\Desktop\elk-siem\filebeat\data] Logs path: [C:\Users\sambh\OneDrive\Desktop\elk-siem\filebeat\logs] Hostfs Path: [/]
+2026-02-11T12:10:34.649+0530	INFO	instance/beat.go:694	Beat ID: eafaf170-1b74-4923-9563-c2522bdb406b
+2026-02-11T12:10:34.808+0530	WARN	[add_cloud_metadata]	add_cloud_metadata/provider_aws_ec2.go:79	read token request for getting IMDSv2 token returns empty: Put "http://169.254.169.254/latest/api/token": dial tcp 169.254.169.254:80: connectex: A socket operation was attempted to an unreachable network.. No token in the metadata request will be used.
+2026-02-11T12:10:34.809+0530	INFO	[beat]	instance/beat.go:1040	Beat info	{"system_info": {"beat": {"path": {"config": "C:\\Users\\sambh\\OneDrive\\Desktop\\elk-siem\\filebeat", "data": "C:\\Users\\sambh\\OneDrive\\Desktop\\elk-siem\\filebeat\\data", "home": "C:\\Users\\sambh\\OneDrive\\Desktop\\elk-siem\\filebeat", "logs": "C:\\Users\\sambh\\OneDrive\\Desktop\\elk-siem\\filebeat\\logs"}, "type": "filebeat", "uuid": "eafaf170-1b74-4923-9563-c2522bdb406b"}}}
+2026-02-11T12:10:34.809+0530	INFO	[beat]	instance/beat.go:1049	Build info	{"system_info": {"build": {"commit": "93708bd74e909e57ed5d9bea3cf2065f4cc43af3", "libbeat": "7.17.0", "time": "2022-01-28T09:53:29.000Z", "version": "7.17.0"}}}
+2026-02-11T12:10:34.809+0530	INFO	[beat]	instance/beat.go:1052	Go runtime info	{"system_info": {"go": {"os":"windows","arch":"amd64","max_procs":12,"version":"go1.17.5"}}}
+2026-02-11T12:10:34.809+0530	INFO	[add_cloud_metadata]	add_cloud_metadata/add_cloud_metadata.go:101	add_cloud_metadata: hosting provider type not detected.
+2026-02-11T12:10:34.890+0530	INFO	[beat]	instance/beat.go:1056	Host info	{"system_info": {"host": {"architecture":"x86_64","boot_time":"2026-02-11T11:30:44.18+05:30","name":"sambhav","ip":["fe80::126e:6250:5238:4baa/64","169.254.199.18/16","fe80::e17b:89ea:6aa9:e81/64","169.254.128.161/16","fe80::3647:fd35:417a:f795/64","192.168.56.1/24","fe80::2d28:3485:2036:d09b/64","169.254.206.224/16","fe80::a59f:8b88:d7d6:708/64","169.254.20.67/16","2409:40e2:19:40a2:df6f:8a23:29d1:82bb/64","2409:40e2:19:40a2:d1b5:522e:a1f2:baec/128","fe80::309a:18e9:51d2:7dd/64","10.16.58.248/24","fe80::8c64:99f4:6309:fcbf/64","169.254.184.145/16","::1/128","127.0.0.1/8","fe80::4385:d4d5:8c1c:c0ff/64","172.27.176.1/20"],"kernel_version":"10.0.26100.7824 (WinBuild.160101.0800)","mac":["64:4e:d7:16:a6:eb","0a:00:27:00:00:12","52:5a:65:74:4e:27","52:5a:65:74:4e:37","50:5a:65:74:4e:27","50:5a:65:74:4e:26","00:15:5d:d5:02:87"],"os":{"type":"windows","family":"windows","platform":"windows","name":"Windows 10 Home Single Language","version":"10.0","major":10,"minor":0,"patch":0,"build":"26200.7840"},"timezone":"IST","timezone_offset_sec":19800,"id":"51f65cbb-c435-491a-a82f-22a306d87168"}}}
+2026-02-11T12:10:34.891+0530	INFO	[beat]	instance/beat.go:1085	Process info	{"system_info": {"process": {"cwd": "C:\\Users\\sambh\\OneDrive\\Desktop\\elk-siem\\filebeat", "exe": "C:\\Users\\sambh\\OneDrive\\Desktop\\elk-siem\\filebeat\\filebeat.exe", "name": "filebeat.exe", "pid": 2788, "ppid": 19936, "start_time": "2026-02-11T12:10:34.477+0530"}}}
+2026-02-11T12:10:34.891+0530	INFO	instance/beat.go:328	Setup Beat: filebeat; Version: 7.17.0
+2026-02-11T12:10:34.891+0530	INFO	[index-management]	idxmgmt/std.go:184	Set output.elasticsearch.index to 'filebeat-7.17.0' as ILM is enabled.
+2026-02-11T12:10:34.891+0530	INFO	[esclientleg]	eslegclient/connection.go:105	elasticsearch url: http://localhost:9200
+2026-02-11T12:10:34.891+0530	INFO	[publisher]	pipeline/module.go:113	Beat name: sambhav
+2026-02-11T12:10:34.894+0530	INFO	[esclientleg]	eslegclient/connection.go:105	elasticsearch url: http://localhost:9200
+2026-02-11T12:10:34.902+0530	INFO	[esclientleg]	eslegclient/connection.go:284	Attempting to connect to Elasticsearch version 7.17.0
+2026-02-11T12:10:34.912+0530	INFO	[index-management]	idxmgmt/std.go:261	Auto ILM enable success.
+2026-02-11T12:10:34.920+0530	INFO	[index-management.ilm]	ilm/std.go:170	ILM policy filebeat exists already.
+2026-02-11T12:10:34.920+0530	INFO	[index-management]	idxmgmt/std.go:397	Set setup.template.name to '{filebeat-7.17.0 {now/d}-000001}' as ILM is enabled.
+2026-02-11T12:10:34.920+0530	INFO	[index-management]	idxmgmt/std.go:402	Set setup.template.pattern to 'filebeat-7.17.0-*' as ILM is enabled.
+2026-02-11T12:10:34.920+0530	INFO	[index-management]	idxmgmt/std.go:436	Set settings.index.lifecycle.rollover_alias in template to {filebeat-7.17.0 {now/d}-000001} as ILM is enabled.
+2026-02-11T12:10:34.920+0530	INFO	[index-management]	idxmgmt/std.go:440	Set settings.index.lifecycle.name in template to {filebeat {"policy":{"phases":{"hot":{"actions":{"rollover":{"max_age":"30d","max_size":"50gb"}}}}}}} as ILM is enabled.
+2026-02-11T12:10:34.922+0530	INFO	template/load.go:197	Existing template will be overwritten, as overwrite is enabled.
+2026-02-11T12:10:35.723+0530	INFO	template/load.go:131	Try loading template filebeat-7.17.0 to Elasticsearch
+2026-02-11T12:10:35.910+0530	INFO	template/load.go:123	Template with name "filebeat-7.17.0" loaded.
+2026-02-11T12:10:35.910+0530	INFO	[index-management]	idxmgmt/std.go:297	Loaded index template.
+2026-02-11T12:10:36.329+0530	INFO	[index-management.ilm]	ilm/std.go:140	Index Alias filebeat-7.17.0 successfully created.
+2026-02-11T12:10:36.329+0530	INFO	kibana/client.go:180	Kibana url: http://localhost:5601
+2026-02-11T12:10:37.560+0530	INFO	kibana/client.go:180	Kibana url: http://localhost:5601
+2026-02-11T12:11:55.057+0530	INFO	instance/beat.go:869	Kibana dashboards successfully loaded.
+2026-02-11T12:11:55.057+0530	WARN	[cfgwarn]	instance/beat.go:594	DEPRECATED: Setting up ML using Filebeat is going to be removed. Please use the ML app to setup jobs. Will be removed in version: 8.0.0
+2026-02-11T12:11:55.058+0530	INFO	[esclientleg]	eslegclient/connection.go:105	elasticsearch url: http://localhost:9200
+2026-02-11T12:11:55.063+0530	INFO	[esclientleg]	eslegclient/connection.go:284	Attempting to connect to Elasticsearch version 7.17.0
+2026-02-11T12:11:55.063+0530	INFO	kibana/client.go:180	Kibana url: http://localhost:5601
+2026-02-11T12:11:55.081+0530	WARN	fileset/modules.go:463	X-Pack Machine Learning is not enabled
+2026-02-11T12:11:55.098+0530	WARN	fileset/modules.go:463	X-Pack Machine Learning is not enabled
+2026-02-11T12:11:55.098+0530	INFO	[esclientleg]	eslegclient/connection.go:105	elasticsearch url: http://localhost:9200
+2026-02-11T12:11:55.101+0530	INFO	[esclientleg]	eslegclient/connection.go:284	Attempting to connect to Elasticsearch version 7.17.0
+2026-02-11T12:11:55.103+0530	INFO	[esclientleg]	eslegclient/connection.go:105	elasticsearch url: http://localhost:9200
+2026-02-11T12:11:55.107+0530	INFO	[esclientleg]	eslegclient/connection.go:284	Attempting to connect to Elasticsearch version 7.17.0
+2026-02-11T12:11:55.438+0530	INFO	[modules]	fileset/pipelines.go:133	Elasticsearch pipeline loaded.	{"pipeline": "filebeat-7.17.0-system-auth-pipeline"}
+2026-02-11T12:11:55.518+0530	INFO	[modules]	fileset/pipelines.go:133	Elasticsearch pipeline loaded.	{"pipeline": "filebeat-7.17.0-system-syslog-pipeline"}
+2026-02-11T12:11:55.518+0530	INFO	cfgfile/reload.go:262	Loading of config files completed.
+2026-02-11T12:11:55.518+0530	INFO	[load]	cfgfile/list.go:129	Stopping 1 runners ...
